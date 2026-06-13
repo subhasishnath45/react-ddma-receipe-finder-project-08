@@ -1,0 +1,12 @@
+/**
+ * tailwind.css — Tailwind CSS Entry File
+ * ----------------------------------------
+ * These three directives inject Tailwind's base styles, component classes,
+ * and utility classes into the build. Imported once in App.jsx.
+ *
+ * Use utility classes in JSX (e.g. className="text-3xl font-bold mb-4")
+ * for most layout and typography. See tailwind.config.js for customization.
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

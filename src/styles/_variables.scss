@@ -1,0 +1,21 @@
+/**
+ * _variables.scss — SCSS Design Tokens
+ * -------------------------------------
+ * SCSS variables for colors and breakpoints. Imported by custom.scss.
+ * Tailwind handles most styling; these are available for SCSS-only rules.
+ */
+// Brand / semantic colors (aligned with Bootstrap defaults)
+$primary-color: #0d6efd;
+$secondary-color: #6c757d;
+$success-color: #198754;
+$danger-color: #dc3545;
+$warning-color: #ffc107;
+$info-color: #0dcaf0;
+
+$spacing-unit: 0.5rem;
+
+// Breakpoints matching Tailwind defaults for consistent responsive design
+$sm: 640px;
+$md: 768px;
+$lg: 1024px;
+$xl: 1280px;

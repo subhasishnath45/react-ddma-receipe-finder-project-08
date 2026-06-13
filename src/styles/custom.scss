@@ -1,0 +1,40 @@
+/**
+ * custom.scss — Project-Specific Styles
+ * --------------------------------------
+ * Prefer Tailwind utilities in components. Use this file for:
+ *   - Effects that are awkward with utilities alone (hover transitions)
+ *   - Shared class names like .recipe-card used in multiple places
+ */
+@import './variables';
+
+// Tailwind's `.collapse` utility (visibility: collapse) clashes with Bootstrap's
+// `.collapse` navbar class and hides nav links. Scoped override restores visibility.
+.navbar-collapse.collapse {
+  visibility: visible;
+}
+
+// Responsive images — prevents overflow on small screens
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+// Card lift effect on hover — applied via className="recipe-card"
+.recipe-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
